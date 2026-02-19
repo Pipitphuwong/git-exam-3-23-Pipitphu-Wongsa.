@@ -1,4 +1,3 @@
-<h1>Pipitphu Wongsa<h1>
 <h5>Pipitphu Wongsa</h5>
 * ข้อที่ 1: Pipitphu เป็น Ops (Operations) ที่มีหน้าที่ในการดูแลและจัดการระบบ
 Git Repository
